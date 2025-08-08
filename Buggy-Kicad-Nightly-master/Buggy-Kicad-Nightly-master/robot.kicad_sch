@@ -170,7 +170,7 @@
 		(uuid "e0473e00-c410-44a4-927e-d98fb5bb980e")
 	)
 	(bus_entry
-		(at 55.88 26.67)
+		(at 55.88 41.91)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -188,7 +188,7 @@
 		(uuid "e7d9c1db-71c3-4eb5-bc5b-3e95265f2e24")
 	)
 	(bus_entry
-		(at 55.88 25.4)
+		(at 55.88 40.64)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -286,7 +286,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 25.4) (xy 55.88 25.4)
+			(xy 38.1 40.64) (xy 55.88 40.64)
 		)
 		(stroke
 			(width 0)
@@ -346,7 +346,7 @@
 	)
 	(bus
 		(pts
-			(xy 58.42 27.94) (xy 58.42 29.21)
+			(xy 58.42 43.18) (xy 58.42 44.45)
 		)
 		(stroke
 			(width 0)
@@ -366,7 +366,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 26.67) (xy 55.88 26.67)
+			(xy 38.1 41.91) (xy 55.88 41.91)
 		)
 		(stroke
 			(width 0)
@@ -426,7 +426,7 @@
 	)
 	(bus
 		(pts
-			(xy 58.42 29.21) (xy 58.42 52.07)
+			(xy 58.42 44.45) (xy 58.42 52.07)
 		)
 		(stroke
 			(width 0)
@@ -465,8 +465,8 @@
 		)
 	)
 	(hierarchical_label "D_N"
-		(shape input)
-		(at 38.1 26.67 180)
+		(shape bidirectional)
+		(at 38.1 41.91 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -475,7 +475,7 @@
 		)
 		(uuid "0dd9679d-179f-4a18-9dd3-f95144bba4bb")
 		(property "Sheet References" "${INTERSHEET_REFS}"
-			(at 38.1 26.67 0)
+			(at 38.1 41.91 0)
 			(hide yes)
 			(effects
 				(font
@@ -505,8 +505,8 @@
 		)
 	)
 	(hierarchical_label "D_P"
-		(shape input)
-		(at 38.1 25.4 180)
+		(shape bidirectional)
+		(at 38.1 40.64 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -515,7 +515,7 @@
 		)
 		(uuid "6cf0a3a4-e675-4032-a6b5-e5e5c2c4b8be")
 		(property "Sheet References" "${INTERSHEET_REFS}"
-			(at 38.1 25.4 0)
+			(at 38.1 40.64 0)
 			(hide yes)
 			(effects
 				(font
@@ -565,7 +565,7 @@
 		)
 	)
 	(hierarchical_label "D_N"
-		(shape input)
+		(shape bidirectional)
 		(at 38.1 66.04 180)
 		(effects
 			(font
@@ -585,7 +585,7 @@
 		)
 	)
 	(hierarchical_label "D_P"
-		(shape input)
+		(shape bidirectional)
 		(at 38.1 64.77 180)
 		(effects
 			(font
@@ -941,48 +941,6 @@
 		)
 	)
 	(sheet
-		(at 25.4 31.75)
-		(size 12.7 6.35)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 255 255 194 1.0000)
-		)
-		(uuid "995ad990-5fae-4a61-8d68-8f09a7e99702")
-		(property "Sheetname" "batt"
-			(at 25.4 31.0384 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "batt.kicad_sch"
-			(at 25.4 38.6846 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "robot"
-				(path "/26d8f456-f093-4308-8318-4d064565c287"
-					(page "6")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 25.4 58.42)
 		(size 12.7 8.89)
 		(exclude_from_sim no)
@@ -994,7 +952,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1.0000)
+			(color 255 255 194 1)
 		)
 		(uuid "a7472255-1cb6-48ea-aa9b-bab29fa34eb2")
 		(property "Sheetname" "RP2040"
@@ -1025,7 +983,7 @@
 		)
 	)
 	(sheet
-		(at 25.4 24.13)
+		(at 25.4 39.37)
 		(size 12.7 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1036,11 +994,11 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1.0000)
+			(color 255 255 194 1)
 		)
 		(uuid "bc3d51e4-a9d0-4211-aed5-c501f13ee49f")
 		(property "Sheetname" "sheet_1_USB Connector"
-			(at 25.4 21.59 0)
+			(at 25.4 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1049,7 +1007,7 @@
 			)
 		)
 		(property "Sheetfile" "sheet_1_USB Connector.kicad_sch"
-			(at 25.4 27.94 0)
+			(at 25.4 43.18 0)
 			(hide yes)
 			(effects
 				(font
@@ -1077,7 +1035,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1.0000)
+			(color 255 255 194 1)
 		)
 		(uuid "fc595df2-01dc-437e-b048-8afed95a4f0d")
 		(property "Sheetname" "sheet_3_DC Motor Driver"

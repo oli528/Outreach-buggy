@@ -494,13 +494,14 @@
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
+        "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
       }
     ],
     "meta": {
-      "version": 4
+      "version": 5
     },
     "net_colors": null,
     "netclass_assignments": null,
@@ -622,6 +623,14 @@
       "version": 1
     },
     "net_format_name": "",
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "workbook_filename": ""
+    },
     "page_layout_descr_file": "kicad-embed://pagelayout_default.kicad_wks",
     "plot_directory": "",
     "space_save_all_events": true,
@@ -650,10 +659,6 @@
     [
       "a7472255-1cb6-48ea-aa9b-bab29fa34eb2",
       "RP2040"
-    ],
-    [
-      "995ad990-5fae-4a61-8d68-8f09a7e99702",
-      "batt"
     ]
   ],
   "text_variables": {},
