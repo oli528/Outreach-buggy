@@ -1,0 +1,1242 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "9.99")
+	(uuid "26d8f456-f093-4308-8318-4d064565c287")
+	(paper "A3")
+	(title_block
+		(title "Cover")
+		(date "2025/07/10")
+		(rev "0")
+		(comment 2 "oliverstudman1@gmail.com")
+		(comment 3 "robot")
+	)
+	(lib_symbols
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(bus_entry
+		(at 55.88 64.77)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "188a0f65-1800-45b7-895c-ca394145fdfa")
+	)
+	(bus_entry
+		(at 55.88 49.53)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ece7a52-48aa-49c5-b397-bff0d78a48f5")
+	)
+	(bus_entry
+		(at 55.88 66.04)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "38b47107-279b-416c-854e-f1d019a2faa1")
+	)
+	(bus_entry
+		(at 55.88 62.23)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c591d77-7c6b-4441-8d94-edd714efeb40")
+	)
+	(bus_entry
+		(at 55.88 60.96)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5307aa94-1a5d-4114-9c7a-262aaf6a4fba")
+	)
+	(bus_entry
+		(at 55.88 50.8)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fc214c1-42a6-4d7e-9073-a4287fd78285")
+	)
+	(bus_entry
+		(at 55.88 63.5)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fbfbc14-f540-424b-a875-815b09967aad")
+	)
+	(bus_entry
+		(at 55.88 52.07)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0473e00-c410-44a4-927e-d98fb5bb980e")
+	)
+	(bus_entry
+		(at 55.88 26.67)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e316adba-5842-4d18-91ef-85ddbd454a5c")
+	)
+	(bus_entry
+		(at 55.88 66.04)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7d9c1db-71c3-4eb5-bc5b-3e95265f2e24")
+	)
+	(bus_entry
+		(at 55.88 25.4)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed91ddf-84a6-46b7-9b87-265fff70ad34")
+	)
+	(bus_entry
+		(at 55.88 53.34)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f981946c-cf58-4500-861b-a20967a38cf7")
+	)
+	(bus_entry
+		(at 55.88 59.69)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd601ab3-93d5-4391-b2a7-ab1b4574dfc1")
+	)
+	(wire
+		(pts
+			(xy 38.1 66.04) (xy 55.88 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07aa228b-2197-457e-94d6-310e90d13c17")
+	)
+	(wire
+		(pts
+			(xy 38.1 63.5) (xy 55.88 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e647510-e316-444f-98f7-c0b59bc5a87f")
+	)
+	(wire
+		(pts
+			(xy 38.1 53.34) (xy 55.88 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee93ccf-89c9-47f3-b261-55149a79e2bc")
+	)
+	(bus
+		(pts
+			(xy 58.42 62.23) (xy 58.42 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10cbfe24-f782-44a8-8f41-20b26e74b573")
+	)
+	(wire
+		(pts
+			(xy 38.1 50.8) (xy 55.88 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31f7a502-f950-4a96-9738-de3ad59498f5")
+	)
+	(wire
+		(pts
+			(xy 38.1 60.96) (xy 55.88 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b12220c-f2b2-424d-be73-77cddd9f9c30")
+	)
+	(bus
+		(pts
+			(xy 58.42 55.88) (xy 58.42 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "526ad6f5-6db2-4f7f-813c-1760cb98f448")
+	)
+	(wire
+		(pts
+			(xy 38.1 25.4) (xy 55.88 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "551d12f4-7bb1-4087-80ec-5a74edf5c56f")
+	)
+	(bus
+		(pts
+			(xy 58.42 54.61) (xy 58.42 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ca8441f-e187-4f4f-9bef-4d5bd9bc5908")
+	)
+	(bus
+		(pts
+			(xy 58.42 67.31) (xy 58.42 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b34352d-b349-4149-a426-6b65de391ae6")
+	)
+	(bus
+		(pts
+			(xy 58.42 63.5) (xy 58.42 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "884e5820-f7a0-4ac7-84e0-c336e52427f3")
+	)
+	(wire
+		(pts
+			(xy 38.1 52.07) (xy 55.88 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a224290-57d0-4feb-9870-9f9f14faa472")
+	)
+	(wire
+		(pts
+			(xy 38.1 59.69) (xy 55.88 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9289f7fc-3ff2-46e2-ae16-1b80253b4a2a")
+	)
+	(bus
+		(pts
+			(xy 58.42 27.94) (xy 58.42 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fce3354-d781-4dd9-93e5-1cdcfb39aede")
+	)
+	(wire
+		(pts
+			(xy 38.1 62.23) (xy 55.88 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fe1af10-e600-4127-8551-a0a27e6a0337")
+	)
+	(wire
+		(pts
+			(xy 38.1 26.67) (xy 55.88 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a866d921-068d-444f-b2e3-8d794daeff67")
+	)
+	(bus
+		(pts
+			(xy 58.42 64.77) (xy 58.42 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d04c69be-c982-4c60-bca3-57b108ffcc3f")
+	)
+	(wire
+		(pts
+			(xy 38.1 64.77) (xy 55.88 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2aeb5bb-f997-49c0-ac11-69ed8f56e3f4")
+	)
+	(wire
+		(pts
+			(xy 38.1 49.53) (xy 55.88 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d958f400-a461-4fd6-b776-732237155692")
+	)
+	(bus
+		(pts
+			(xy 58.42 66.04) (xy 58.42 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df3922b3-991f-49c9-bdfd-bdc2ee58d591")
+	)
+	(bus
+		(pts
+			(xy 58.42 53.34) (xy 58.42 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee567835-a0bf-4839-808a-ca4a421b8031")
+	)
+	(bus
+		(pts
+			(xy 58.42 29.21) (xy 58.42 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5202921-faf7-4230-b847-fa812930b924")
+	)
+	(bus
+		(pts
+			(xy 58.42 52.07) (xy 58.42 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5f709b6-a9bd-4b7c-a396-bee8d2ee62bb")
+	)
+	(hierarchical_label "IN3"
+		(shape input)
+		(at 38.1 52.07 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "00514dc4-aede-4d39-a481-a192e1ffdcb1")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 52.07 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "D_N"
+		(shape input)
+		(at 38.1 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0dd9679d-179f-4a18-9dd3-f95144bba4bb")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 26.67 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN4"
+		(shape input)
+		(at 38.1 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "50e2e78c-5a74-409f-9570-1c365a05b727")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 63.5 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "D_P"
+		(shape input)
+		(at 38.1 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6cf0a3a4-e675-4032-a6b5-e5e5c2c4b8be")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 25.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN2"
+		(shape input)
+		(at 38.1 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74c68880-b344-47e1-9e8d-b193ac5f49f0")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 50.8 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN4"
+		(shape input)
+		(at 38.1 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "87c5d689-cdc5-4b5d-ab19-1b5b1be34524")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 53.34 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "D_N"
+		(shape input)
+		(at 38.1 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "984c1a33-6a71-498f-8650-266f1cae973e")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 66.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "D_P"
+		(shape input)
+		(at 38.1 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a3eb30df-f39e-423b-bf18-458781ed609f")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN1"
+		(shape input)
+		(at 38.1 59.69 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aa35983b-1c70-4894-8b98-f65b3b954dde")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 59.69 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN3"
+		(shape input)
+		(at 38.1 62.23 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d59adb47-3518-457e-aa1e-b74a2dc52817")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 62.23 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN2"
+		(shape input)
+		(at 38.1 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "da359beb-3170-4740-8068-c712ce637b22")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 60.96 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN1"
+		(shape input)
+		(at 38.1 49.53 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "df6ee074-fc7f-4c7d-b815-998fecf0f02e")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 38.1 49.53 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1691ec51-0674-4697-a830-680a28ea610b")
+		(property "Reference" "H4"
+			(at 27.94 102.8699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 27.94 105.4099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 99.06 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51dabccc-6b9a-477b-a160-66d5ab836197")
+		(property "Reference" "H3"
+			(at 27.94 97.7899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 27.94 100.3299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 99.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 88.9 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "58058685-6457-4cba-b283-981aaab0c2ee")
+		(property "Reference" "H1"
+			(at 27.94 87.6299 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 27.94 90.1699 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project ""
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 25.4 93.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7b5fe377-b2d7-4b08-a449-aa044150c6f5")
+		(property "Reference" "H2"
+			(at 27.94 92.7099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 27.94 95.2499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(at 25.4 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 25.4 93.98 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 31.75)
+		(size 12.7 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "995ad990-5fae-4a61-8d68-8f09a7e99702")
+		(property "Sheetname" "batt"
+			(at 25.4 31.0384 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "batt.kicad_sch"
+			(at 25.4 38.6846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 58.42)
+		(size 12.7 8.89)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "a7472255-1cb6-48ea-aa9b-bab29fa34eb2")
+		(property "Sheetname" "RP2040"
+			(at 25.4 56.896 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "RP2040.kicad_sch"
+			(at 25.4 62.8146 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 24.13)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "bc3d51e4-a9d0-4211-aed5-c501f13ee49f")
+		(property "Sheetname" "sheet_1_USB Connector"
+			(at 25.4 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "sheet_1_USB Connector.kicad_sch"
+			(at 25.4 27.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 48.26)
+		(size 12.7 6.35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "fc595df2-01dc-437e-b048-8afed95a4f0d")
+		(property "Sheetname" "sheet_3_DC Motor Driver"
+			(at 25.4 45.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "sheet_3_DC Motor Driver.kicad_sch"
+			(at 25.4 52.07 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "A3_ISO5457-1999_ISO7200-2004-compact_ASMEY1435-2014_EN.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAZK/0nAObxjiUAsbYBjFNC2NYgPR4/W6la7o6q/n80joiIMrPQzEAaUVV9RAwPiQCGAHgA
+				DA2TyuRBQhHQqREnnIz5+np/f7Nzy83NjzHXdumy1avXWt/tznS9lzOfkKKjj4ySnC5T6uo+65TQ
+				rBx9ohQtHPAFJlYaLyDJ0ShFF9OcE6SmyRWYSDrPtkoRRkIXEpMiZp7FjtWKORFlRCnKOM9ysMaN
+				qJoacTpKaWasHFWAgKmZNlBGImIgygm62LFkUi750qVsb292jveZn3NuG2RwwYcOG7JDuP7+/t5z
+				39+NMa/3/y5lO5wzQ7i9j19b3X4yq2BeIuWA5yXK5s3ycLCI5KGB4uDwcM/QMLE4TCiQiiTS/nQ5
+				t4ShIULGKcWLbiiiWWksHH26HZ3SROG6TauJcvSZGtFywAIQlAZLZaKgAVElTVQV39vlHL/+frd+
+				fVvHymtbr9b7vPap+6ds2fHyt9Z17vgLpmTfp3FCc5KwV3V5LX5WVzcajlaTC3QdDliaMJvMcvku
+				3WW7ZJfrj34J7STcIswgbDWC8zP3RzfkhtvwQQcbQ8ZsOfZvzBl3L8b8vOzstXsXBAABT3PwL2MY
+				MKg4P4esu4izb5TVbCH/q117CztD3J8+44YYeDxjrKgsxy6MBC3wP01VRUoxaZzQLufAiBTGbepG
+				QjFDUZqKEsTMjP5ZpZnQrNYuajN1SvFCc5ki7TEmSVEPxr6BOhEnFCWkfceLFGWkiFIz0CWSKi7R
+				8rS249X62jsmFSc0ZmCBhqixaE1mJEiSoqQwjAHhESGINNukDUIwFMIgEIPhFAtBHMJwGEREQARE
+				GBEQYgiBUlDtuMI6lKK1GEJJ/1RUhua5g9Q2MLR9hoj8S+76BFXLQIwlU0HzfNzkn4lrqV9L681S
+				JUlxRwyAwxLSDEkMFZlUMzBNnjqTmW0Ac/5OQoD49JdEY3+GcHFhyJtsyfddL0VIORPnkYOJBqJT
+				CsoADZ/Hfd+twK4vqiWZBLv6OzHpbvgH+f3X7vvTgwQCHIREzLaPifjImaXWCu7EoiEJjngbyo0s
+				NUJ1AGZN3WadzCAQYhtBAtGIZgkcS68QYTOuzbnQRVEUHJtNpL+vNwfdCY1akrVACwrPzQcxLfaS
+				jKcDsE2rKiXF3ttftKykbN9+FUhBSJcm88BC8hUTc4sCaAcC2dlIIepusvIZGJ11qYaaMOFQcxlr
+				szoLH0hY/h6GY0tIF0uNgL6T6IevPwWR8z8Nxl72cebqERJ2QPXY4maKZxjHmPElfgqjiAeMPPix
+				nOcmj34s57lJB3o3dcZH5u0vx1lcfpPjqTpGE0TkmOEY9ZRZtSkxZHfVen78GiW4DOknK4OoDc4e
+				MToMRSwT+Unn+4IBU9MU3CCZBGzpmmoDl1zg8d8XCtu3uPjzPSzasM0Ndwz3l2Ex8BmDy4LlVbGc
+				pKv03pYG5FA3U21ocjhNW+63QoMUWqhGi1xs7Ox0CAnHWElAjhoZM1GmWhZ3+63yjAIDsXAHe1EP
+				lgwZi6oyk/B0QSHDFaeYgBEp+kMv35aXpOf0NCMFt9h2A7GB/ty7Nb3HfwfLI70DmGe4AGSRPUCS
+				sc22iutP2mclOTy/kt9GUemcltx4dbl56dItFgey8REV+QxXG7gKDpVcJiT8lsAw2kllmwfXbBn7
+				kkESsFI33khk2hMGslYpFygeL4MWIBCQRMEc87Dlok95RQ0=|
+			)
+			(checksum "CA38C561E362B11868823E9C4DF14321")
+		)
+		(file
+			(name "A3_ISO5457-1999_ISO7200-2004_ASMEY1435-2014_EN.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WBjK10oAIaxjSUQr7YBXFZC1+7EZWRzd+SV/scud64n5qWlTUnluPGrUFXlWwCAhwCEAHUA
+				korEIUIR0IkRJ5yM+fp6f3+zc8vNzY8x13bpstWr11rf7c50vZczl5Dio5CMkpwwU+rqPuuUl1k9
+				CkUpWjjgCk2sNFZcpEejFFVMc06QmiZPaCL5QNsqRRp5qYiYmbiBFjdWJ6ZEdBGlaPNAq8EaM6Jq
+				YsT5KMWZsXpUAQImZ+pcNhFRc6GeLJmUS750Kdvbm53jfebnnNsGGVzwocOG7BCuv7+/99z3d2PM
+				6/2/S9kN58wQbu/j11a3oc0qmJhIOeCJibJ5szgaDBJxmFAaGhzuGSYSS4OE8qhEIO1Pl3NHGCYQ
+				Mk4pYrSTiWbFoXgU6n50SlPGdZtWE/UoNDGi5YAFHigTS0WioAyTjh3v6u9/vHi57u727Nmy5cVc
+				3fNTXs/ZbuvWz1zXueMvmJJ9n8Z5mZOEvarLazG0utrBeLSaXKDbcMDSpOlslst36S7bJbtcd/RL
+				aBfhBmH2YKsRnJ+5O7ohN9yGDzrYGDJmy7F/Y864ezHm52Vnr927QBe7AAFQa/AvYxgwqDw/f6w7
+				iLNvlNVsH7tWu/YWdn64+8PA4xnjRGU1dmmkywL/41RVpJmpuYZFpDBuUzvyEjcUxakoQdzMyLKL
+				VZypqxfVmTqlWMHBTBBnbzFJinKs9Q5UiTgvUT7ad8RIUcZMlLq5YCJpAhMtUGs7ftfXvjGpKKFx
+				A6NKmqgqvscBgYyosWBORkREkpQkhWEM0RUhiDTbpA1SMBTCIBCDwRQLQRzCcBhEREAERBgREGKM
+				cVJQ7WCrGxTIrmvWekplbCgCwpB62hy1IwMFe041J9tAWF1TBQ9bu6VHJleLeC16OKctBwsLUZiO
+				F6owlTTO8U/CQ6U3CDZgmz11EjN3ADPTjBZBrE0CId0XWvWqaWzPUFy8AuR3trLGvbMg89KDp4tw
+				6YuoaGBC4HQgCFSYZPYV9b4sopKSSRAGczgTbRI/meP/wcb/fZBGyJIHZ+wpGQCz2XmuPeD8fa+o
+				bN5cQWH2Al9uhMJwrk3xktQGCAzDVjU0ihMpFJWxDlx0GSYUg3NxlQKX4lbOLP390zhoOOjUEsMV
+				GlF4b2YQ07jv7kskANtm8cqkQL0jiunhy47cT6GnweliPh5dSD4tAm65Aw1ZIDsV+a46XVbsg0dj
+				3FVLKdiwrz1PZ7O6xrgEWPM0cDnvIP28pgHa9dx6mJrbxJ2/0zAC8QxkeO1zgQwUVy9+vTi68TRD
+				XuJ3ZQTxIBUu9ZJi5BFo7CBpX8l0+rrFjC0zGVIW2QJ5KpFNdIz6KmLOQo5RIplVk/4DXwX6Lhxf
+				fgUh/xHM5OBps8I4oo2OGNZBfqJ9B1QM0LUNus6wB1v6T1UHHz6wFJij4oICdW6UVBVWytTCATj7
+				yUhMfMbxoqIJa8HFvZp4bywD8kY3g2y2UjhNXe677oEUylajVS52dEP6p8IBKRPneJAZvMqkU2bn
+				ZCVkyAGImW3Yi3yw2GCAqDRlMk0XNGS+4gQLZJuiP/aMaNlJ+m9ZM35wC97OIjY2nyNArYt6T+ES
+				8psT4NkPy7IOChCdzblbZbHPQLPyOLy4kncf3oYqZVTTmmRrsb9bPK7ClqnujcSu2pAqyM1pmVj6
+				21TQe+Az20bcTaVv4UsltRB0UkYCTcuWQPwqRYFiNyWTmQxhSRSSYwS2XPgkr9U=|
+			)
+			(checksum "0D24DA3BE77818C582D21765726CD6C9")
+		)
+		(file
+			(name "A3_ISO5457-1999_ISO7200-2004_DE.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAYJC0jAHYqfSxQbdswM4vIzGhC+Iidkt/r4pDZ7//GJHMBYDwxU7fd3b1TRqYWx9FlllLV
+				A3QAagBsAIu7I+QXHWOtVvZAZ5e9Ik8aLUAYY5nUW7u6+ToUOpt16qR1mrzUHvsVeqpZ5yfTAcI7
+				MRBt9iezYqb/SWam54slqo2zemlkqRBm4itTcho/ay9PiS4mjaTGaQ/v1Iiox5jfbKb6STW7AAFf
+				TRmQNDEtUKYJrSszqB7pTmhuBF59wFHiIBs4v4iLyMaSsXSWzZJZLpaRHUJ/r53r1pgxdnfddT6d
+				k82oRE9VFO7NPp0q/djGS02ZZp3HmBAQ5n2M+fIrhK+6WlutzNvbIezFEK5eUcL4pGuSxehStjvH
+				GLPOynTYeZlQEb1MJoTT25CZb3wcBZ6XkX2kr9PFU6jOCIEYI2QImzV73Li57u7GHHNsucXufCHj
+				jsstsluQl79+vcv5LuiQ2eMr+4o7H/qpyl67i1tjZ+3aDIxmqefHrgYI08mSIU0ZWF91NQABznuY
+				QYaBggfGzyXL3YE71hxasyVZzRu+hmBmiT/tTGIgxn9IMmgPrJkHZg9TPUSZErJQVeS5h0I3Ohy3
+				rfMyiSSN5+igKo0liFZjVPXQU639K0Tn04mpKqYDd00ni31LhLlMOhXa4sukVpR9SZpPVYTHlmvQ
+				gVCowXBLREQkSVJIc+EVIYgwW3VCOBjDIBDD8RQHMhjCII40REAEREgERECMQcYkqXZgy42/4HWe
+				eTLT/AyNzxJSvQXxFk5QUMIgnpoZKIlgKmjaZPczWXItO+tM3QK1g2zGIAovGMSkRqlUwnFk6QhV
+				GDIY27icPp3HvTYwpa0Lr5XF0IoxnjW8M2qqoAMgW/Eh8OI1YkjT454AzLHP2j7HCYskLSIrFEKP
+				KAolPtHAbyZYYEk4Z0HdPv/8NU+OWYinVDXw2R0mLWvW84m10hi/OkREUiK4ofzHQsiR2VkFrBFc
+				am0Y4LBrk7eLEFwxpFEb4ZuwXshD6K9JKs9uXyrUso8VyBXUzjKt7J9KTaj1+x7Etqmh8AUOwDY5
+				XYUU+J+8kJ6kbh9dBoisUrswdGAB5g9zVUtu9M5bsUBw0VbIIhl3Vz105dBXzOhZWa6feDeHddvC
+				u6k3pDuNugHdtcxPpt7Ive8fhotxhfvEFOTQZeYPG5U7w3glrTBeSSOMV9IG45U0weQrMHTzgky/
+				vDO0h7mz9LS1z4zHjcYRn3lE+NLzyg0zjRMYxDYRJ3qwEzF5eGGZYE8r2RoR5ysXjF8NiAePwm9t
+				rVxFyRHywriYtIplrqJv0YRgacnQodpfndoKTzsgOifwBLnIZyvYMiZv44W86wmyT+X7HMlJPJyy
+				n7vyuEj3ugR+g8qjo+s8qacmXVos99galDH6LNBJSBR0h3CreJdorQpYGEp13QiGxVxsikXAC0ft
+				gE4y7ocPkpYGL6oj4ckCo4AoKuhE1pZcOt6adimUjUEBFeomEqAEHcoT4eeF9VrkKMqDVQ==|
+			)
+			(checksum "5BA7F45D9DFD2C9CD1D4D02A8E5CFFC2")
+		)
+		(file
+			(name "KDT_Template.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WCjGjUfABbjbSHwth4U7IJ1nCBN1s4R6eMyWacSyUADF1PGExmRTWQ2+gJgAF8AZQDTp2/9
+				7dFyWVX+4oct3+BrMe+dNaG8PZ2rLTmp49vRn5jZnA+lpdd0z95c0uMbWtJe1P90x136bXlItH+0
+				3AFS5303nwlDrvP+9OPvWC4JdVbH+Y76R5aPIFJm84EXZAUu7VVlhT8xT5z0nY8vXq/yBz9OnXNe
+				Ax9cqQBKoLU26d/4QTdx7h5FH1udbqZqfWo0mkklZvnGmUPdVh9zqKKV79JvzbYTs9WnrW4qaRBf
+				y2X1/X1IbvBbLvVjncEdehmuQqE0KNb5Bv+TtQTD9pcoFKi9BjTVRRqUhoWbUAPOd7yjn2BVq1qt
+				tGJZnakJJ9kkNBt4Rm12aZxsbZVV+F291WmvSb1AKBgAstpc3/8eSuUbvyhKSV2r1KdP1znMoOWb
+				MGsCAEkgZFilXsdBRu7hNTzP/iQphrdJPI5jULLLZuG+3odXMcgyickWOVxaxkNwjsgE020SSARh
+				wl9IzAgt5XVbY7JZsizb+LNs9JcPhWtSykG2jns0FJV2iwaFS+DOHV+7cNk10PSTPsV5WyKA7agR
+				JjMkIpKUFCRpDVCEyEhVVR0yUBwCEkAMQkYECAJRKCSIRmCIgAgqCUhUEasHF5SSkSTs8AEQFz08
+				AVHg9LjPC9ghT5GGwywH1kBdAidjeeusQbrtZky6DHKaAUe33LLgkNnPGg5Sqw65aYms6z/3QnK6
+				VO/OZtJ66TfopBfXL6yEzzEHKnVZVzLfphpaAHrSzp3DwRaZg+JcqAB85vubD6tGHBp42cfW/M1L
+				xh6NSmhFimhXdLdrsNFj80a4zBMBV9YrVKdg/p/Ghea02POqms8q8M/rDvzv7FcDbX8RpVtydQaF
+				z275ZthZRVBlXAM119kxs7CgYKlpGMgU4ch9AbIxsxUQWfxSwMRqG6sg6gF8n4dtRO3jrqYYNhcz
+				WoEAOT5WM4sBzE+gjOeQ1YkvFxh/3pyIVYbOqEtZl+DHqN5MfF+9w/di/XtE7uMN+aBL7c220BBC
+				4V6CMTS1hwWDdujdZkzB4tagjO14bw9xRb4yYEahXOgDfJnaFWFThX7/FM1gBwZMewrmtrNgRhMQ
+				43DGN0R07Ya3PtLejRHkxq4J2Q4Opsc4WQYeIiNZ41Lj2e/eBW9+jWZWddo9XqLQh9ybGGtIpVko
+				9VyfgPXDXAlvX37lNlQMmePbQ92EjR30wcHmoNpZS/0/WF2SSeG5ZGcoD8OpIjro2fGLwnMgt49B
+				U6JAxcBA8EooA58qn3xuYPGJkZUKowT+oKDBPi64Ynnyn2fV9fwD|
+			)
+			(checksum "F5DEC957D0568B16379B66B93766D016")
+		)
+		(file
+			(name "pagelayout_default.kicad_wks")
+			(type worksheet)
+			(data |KLUv/WAOBwUSALZZTh8gkx7NYG6WKzWfxz4igyxMdJi9ZFvlYmN6X0kQHGRgQwBBAEcA/dcxDFuu
+				3/L8MPyPqww/5lKz6wdj33rJFKu8xa3rfjNGsDF/1Y7fal2/GcX2T9Xe4+8627xr7RoQ+A3eqK34
+				hWbtAtgSe8rWcOYailC/x7/6CaUpG87Nk61b3VPPPFc5+83YetuwoWzZ13XXjyA1jLE/09cgjYVt
+				1W6/fjvm+7obnCkUb3H7LosrAkTQB45Dpqmhi6uWndMXtWrjxYjQFGwIZjSjSUWFNkwKQR/8qSLn
+				vGX/61ZvlvraJjNlR8QmZ8OuqgrG9yTXfwOAwCtIipIkiZKyEKMEYQLK7dIMw4mJ4TFNUkRY1MWT
+				La1q6dc2RDBK7FeJjA+6ar87JuIQDCIX40GO0dtPsYwtnT2jD4jyqZF1oAFRiEpoFBQUJEkHYESE
+				Bq0blQZ4CGw1+gJvJsPNNWbAcJy2Lw9My/cHRcv5Hv7AsisfSJaguXmem7g5m8W4IUZnTkD1ZJQg
+				R0NkhKvc9rLpqVA+O0xhtZ0dzD6BB8U3gsdYMBM+vK3A6RGAxEQ8CJ0iHNFE/8CHp+eChRVGnt5j
+				acT+Mer1gi+vyEZeVkiBjNu2IkhNMnUy59wC/rg+D+knBdEkZuVDXX+HYzrGbqBk6ueXRZkTJXPf
+				h8QTT9zB4HZlYoW6LTMJ5T6QY3Ox5rm94GwIaEUBWD7cahOHcGl2NUgDVYI12qlZQVVRiFECmLmY
+				HzkFWSJs/H45dKgW/ICSBg==|
+			)
+			(checksum "310CF7CA5004202A47F18B2460666603")
+		)
+	)
+)

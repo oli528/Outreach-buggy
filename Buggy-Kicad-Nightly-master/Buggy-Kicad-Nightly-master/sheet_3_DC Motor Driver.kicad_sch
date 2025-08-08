@@ -1,0 +1,4417 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "9.99")
+	(uuid "fc595df2-01dc-437e-b048-8afed95a4f0d")
+	(paper "A3")
+	(title_block
+		(title "TB67H450AFNG,EL Single H-Bridge Motor Driver V1")
+		(date "2025/07/10")
+		(rev "0")
+		(comment 2 "oliverstudman1@gmail.com")
+		(comment 3 "robot")
+	)
+	(lib_symbols
+		(symbol "CELUS:06035C104K4T2A"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "06035C104K4T2A_0_1"
+				(polyline
+					(pts
+						(xy -2.032 2.032) (xy -2.032 1.524) (xy -2.032 1.524) (xy 2.032 1.524) (xy 2.032 1.524) (xy 2.032 2.032)
+						(xy 2.032 2.032) (xy -2.032 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.016) (xy -2.032 0.508) (xy -2.032 0.508) (xy 2.032 0.508) (xy 2.032 0.508) (xy 2.032 1.016)
+						(xy 2.032 1.016) (xy -2.032 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "06035C104K4T2A_1_1"
+				(pin bidirectional line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:284391-2"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "284391-2_0_1"
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 -5.08) (xy 5.08 -5.08) (xy -5.08 -5.08) (xy -5.08 -5.08) (xy -5.08 5.08)
+						(xy -5.08 5.08) (xy 5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "284391-2_1_1"
+				(pin bidirectional line
+					(at -10.16 2.54 0)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 -2.54 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:875105645005"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "875105645005_0_1"
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -0.254) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.778 -0.762) (xy 0.762 -0.762)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 2.032) (xy -2.032 2.032) (xy -2.032 2.032) (xy -2.032 1.524) (xy -2.032 1.524) (xy 2.032 1.524)
+						(xy 2.032 1.524) (xy 2.032 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.032 0.508) (xy 2.032 1.016) (xy 2.032 1.016) (xy -2.032 1.016) (xy -2.032 1.016) (xy -2.032 0.508)
+						(xy -2.032 0.508) (xy 0 0.508) (xy 0 0.508) (xy 2.032 0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "875105645005_1_1"
+				(pin bidirectional line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:GND"
+			(power global)
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground gnd"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:KGM05AR51E104KH"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "KGM05AR51E104KH_0_1"
+				(polyline
+					(pts
+						(xy -2.032 2.032) (xy -2.032 1.524) (xy -2.032 1.524) (xy 2.032 1.524) (xy 2.032 1.524) (xy 2.032 2.032)
+						(xy 2.032 2.032) (xy -2.032 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.016) (xy -2.032 0.508) (xy -2.032 0.508) (xy 2.032 0.508) (xy 2.032 0.508) (xy 2.032 1.016)
+						(xy 2.032 1.016) (xy -2.032 1.016)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0 2.032)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 0.508)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "KGM05AR51E104KH_1_1"
+				(pin bidirectional line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:PVG3A104C01R00"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PVG3A104C01R00_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.286 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 0.508) (xy -1.27 0) (xy -1.27 0) (xy -2.286 -0.508) (xy -2.286 -0.508) (xy -2.286 0)
+						(xy -2.286 0) (xy -2.286 0.508)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08) (xy 0 3.81)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 0 -4.064)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 3.81) (xy 1.016 -4.064) (xy 1.016 -4.064) (xy 0 -4.064) (xy 0 -4.064) (xy -1.016 -4.064)
+						(xy -1.016 -4.064) (xy -1.016 3.81) (xy -1.016 3.81) (xy 0 3.81) (xy 0 3.81) (xy 1.016 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PVG3A104C01R00_1_1"
+				(pin bidirectional line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "W"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "CW"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "CCW"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:RCWE1206R220FKEA"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "RCWE1206R220FKEA_0_1"
+				(polyline
+					(pts
+						(xy -0.889 -2.54) (xy 0.889 -2.54) (xy 0.889 -2.54) (xy 0.889 2.54) (xy 0.889 2.54) (xy -0.889 2.54)
+						(xy -0.889 2.54) (xy -0.889 -2.54)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "RCWE1206R220FKEA_1_1"
+				(pin bidirectional line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0001 0.0001)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:TB67H450AFNG,EL"
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TB67H450AFNG,EL_0_1"
+				(polyline
+					(pts
+						(xy 10.16 -7.62) (xy -10.16 -7.62) (xy -10.16 -7.62) (xy -10.16 7.62) (xy -10.16 7.62) (xy 10.16 7.62)
+						(xy 10.16 7.62) (xy 10.16 -7.62)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TB67H450AFNG,EL_1_1"
+				(pin bidirectional line
+					(at -15.24 5.08 0)
+					(length 5.08)
+					(name "RS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 2.54 0)
+					(length 5.08)
+					(name "IN2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "IN1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -2.54 0)
+					(length 5.08)
+					(name "VREF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -15.24 -5.08 0)
+					(length 5.08)
+					(name "VM"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 5.08 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 2.54 180)
+					(length 5.08)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -2.54 180)
+					(length 5.08)
+					(name "OUT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -5.08 180)
+					(length 5.08)
+					(name "OUT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "CELUS:VSYS"
+			(power global)
+			(pin_names
+				(offset 0.762)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VSYS"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VSYS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VSYS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(hide yes)
+					(name "VSYS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 218.44 193.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "435801e5-232b-435a-acae-a30dc2bfb7d1")
+	)
+	(junction
+		(at 248.92 212.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a7595d9-4380-4926-bba5-a1c27c243a93")
+	)
+	(junction
+		(at 177.8 228.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "599e480b-39f2-4b9e-9681-4db37f536632")
+	)
+	(junction
+		(at 170.18 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7853cfd2-465c-41d1-954e-2fe2536a9a66")
+	)
+	(junction
+		(at 218.44 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "786a3aa2-0de9-4333-96c4-d9d6bb6f14b9")
+	)
+	(junction
+		(at 162.56 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8e5d558b-4c54-4067-b3f4-62f9821562f1")
+	)
+	(junction
+		(at 193.04 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af4acaa3-d0b1-4a64-91b3-7ad5cb2a40bd")
+	)
+	(junction
+		(at 193.04 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bab9fd5a-1fee-4ec4-92d9-7b05214517a2")
+	)
+	(junction
+		(at 241.3 220.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfa39ea2-1ceb-4e17-b13e-a3b40b694502")
+	)
+	(junction
+		(at 233.68 147.32)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e6b63d75-8adc-495b-8104-5bdaa3113ee6")
+	)
+	(wire
+		(pts
+			(xy 241.3 231.14) (xy 241.3 233.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "0d84c3a4-f518-46e6-b280-6308a222771e")
+	)
+	(wire
+		(pts
+			(xy 218.44 182.88) (xy 218.44 180.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "0f258b98-94dd-4776-adeb-4c7fa056855b")
+	)
+	(wire
+		(pts
+			(xy 193.04 162.56) (xy 193.04 160.02)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "165956db-c119-459c-b8ef-eed1dc0ffc3e")
+	)
+	(wire
+		(pts
+			(xy 205.74 182.88) (xy 205.74 180.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "16fb71ef-2055-48c0-be69-79fcaa989042")
+	)
+	(wire
+		(pts
+			(xy 193.04 101.6) (xy 193.04 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "1c5c1eb1-3dbc-49a0-88f9-5c0ebfcb254d")
+	)
+	(wire
+		(pts
+			(xy 170.18 220.98) (xy 182.88 220.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "1ffe7892-c2b2-4153-94a3-58c8001afe8f")
+	)
+	(wire
+		(pts
+			(xy 193.04 99.06) (xy 193.04 96.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "2129cb54-d9e9-4fec-808a-68523920e1db")
+	)
+	(wire
+		(pts
+			(xy 205.74 180.34) (xy 218.44 180.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "2282e108-3ee4-454a-905a-f7967832fbb7")
+	)
+	(wire
+		(pts
+			(xy 236.22 134.62) (xy 241.3 134.62)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "253d3d51-aea8-49d6-9ebf-0a66284b4d47")
+	)
+	(wire
+		(pts
+			(xy 182.88 228.6) (xy 177.8 228.6)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "2f147a93-1675-4dc8-80d4-137b222b5207")
+	)
+	(wire
+		(pts
+			(xy 205.74 193.04) (xy 218.44 193.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "367fe867-6faa-494b-bed6-b39fe707869a")
+	)
+	(wire
+		(pts
+			(xy 177.8 228.6) (xy 177.8 233.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "3c441665-ef6d-4050-8d1b-c42b3ddc1508")
+	)
+	(wire
+		(pts
+			(xy 167.64 139.7) (xy 170.18 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "48ea5f94-8148-432e-87b2-6ab9e11b14f7")
+	)
+	(wire
+		(pts
+			(xy 213.36 228.6) (xy 218.44 228.6)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "509ddba2-be9c-4a60-a7fc-975b5f66fc3d")
+	)
+	(wire
+		(pts
+			(xy 175.26 215.9) (xy 170.18 215.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "533f8cbe-4439-431a-9121-40cf82f7f387")
+	)
+	(wire
+		(pts
+			(xy 218.44 180.34) (xy 218.44 177.8)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "53a21e76-c277-4e90-bd9e-e23b24f6d059")
+	)
+	(wire
+		(pts
+			(xy 193.04 109.22) (xy 193.04 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "56d74331-7ab1-4d09-b0a0-be163f714d51")
+	)
+	(wire
+		(pts
+			(xy 162.56 130.81) (xy 162.56 129.54)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "5f1e5028-0472-4bdd-825d-68b73b7b63f3")
+	)
+	(wire
+		(pts
+			(xy 218.44 193.04) (xy 218.44 195.58)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "5f92df1d-5143-4786-9e02-579d31dd74ba")
+	)
+	(wire
+		(pts
+			(xy 218.44 243.84) (xy 218.44 241.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "6325e8fa-7a2a-4a9e-a2cc-4262367d13c5")
+	)
+	(wire
+		(pts
+			(xy 162.56 147.32) (xy 162.56 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "668078f7-c19d-46aa-b24c-0f1fafe80fce")
+	)
+	(wire
+		(pts
+			(xy 233.68 144.78) (xy 233.68 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "6b8f2ef7-94c1-44ff-bbfc-45d3458b68f3")
+	)
+	(wire
+		(pts
+			(xy 228.6 144.78) (xy 233.68 144.78)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "7172f453-8130-44d1-a935-650a1fd550c2")
+	)
+	(wire
+		(pts
+			(xy 177.8 226.06) (xy 177.8 228.6)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "73ff4c04-5840-4380-8722-017cee530b35")
+	)
+	(wire
+		(pts
+			(xy 218.44 223.52) (xy 217.17 223.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74e821c0-8c72-4d11-a25a-e807d92cca58")
+	)
+	(wire
+		(pts
+			(xy 248.92 212.09) (xy 218.44 212.09)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "788ec035-f0e0-4a5f-adc5-87ebb5d04512")
+	)
+	(wire
+		(pts
+			(xy 170.18 139.7) (xy 198.12 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "78b913bb-68ea-4819-924e-4a97d35c6f0f")
+	)
+	(wire
+		(pts
+			(xy 193.04 137.16) (xy 193.04 130.81)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "8612d8e5-bb4a-4900-854f-809d33a6c971")
+	)
+	(wire
+		(pts
+			(xy 217.17 223.52) (xy 213.36 223.52)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "88743530-ac72-4ba8-b5f0-40f2a1baaa14")
+	)
+	(wire
+		(pts
+			(xy 193.04 111.76) (xy 193.04 114.3)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "89a50e91-543f-4981-b321-70b45821f871")
+	)
+	(wire
+		(pts
+			(xy 205.74 101.6) (xy 205.74 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "8f7e86c3-a2cb-4fc1-ac64-b77440988235")
+	)
+	(wire
+		(pts
+			(xy 175.26 218.44) (xy 175.26 215.9)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "91fb664c-10a5-4613-9421-7a5288edf695")
+	)
+	(wire
+		(pts
+			(xy 248.92 212.09) (xy 248.92 213.36)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "92c4becd-7cab-474a-b652-ceb0c04e74ac")
+	)
+	(wire
+		(pts
+			(xy 236.22 137.16) (xy 236.22 134.62)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9d16fa60-e90a-47cf-8fc0-53e4001b7d46")
+	)
+	(wire
+		(pts
+			(xy 218.44 218.44) (xy 218.44 212.09)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9e1dd7f5-d08f-40c4-b488-10e99d8d6579")
+	)
+	(wire
+		(pts
+			(xy 228.6 137.16) (xy 236.22 137.16)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9e6a41b3-acd1-4e26-ad4b-02f9cf0fd486")
+	)
+	(wire
+		(pts
+			(xy 182.88 218.44) (xy 175.26 218.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "9ff10210-27d8-4985-bb91-20482dba6532")
+	)
+	(wire
+		(pts
+			(xy 213.36 218.44) (xy 218.44 218.44)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "a2a51302-1b2b-4416-9b6f-4b30ecef3c9a")
+	)
+	(wire
+		(pts
+			(xy 198.12 137.16) (xy 193.04 137.16)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "a579c56c-2386-4b44-9167-079db18993b2")
+	)
+	(wire
+		(pts
+			(xy 170.18 142.24) (xy 170.18 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "af30fbfe-773e-4edb-9428-14e39f60ce49")
+	)
+	(wire
+		(pts
+			(xy 205.74 99.06) (xy 193.04 99.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "af4bb158-b975-4be8-9d20-1d7be6c40add")
+	)
+	(wire
+		(pts
+			(xy 241.3 139.7) (xy 228.6 139.7)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b2ed8df4-7002-4273-ac14-5f1c6bad1d45")
+	)
+	(wire
+		(pts
+			(xy 205.74 109.22) (xy 205.74 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "b7c03f98-ff7f-4c9d-afa4-be89b47a6db1")
+	)
+	(wire
+		(pts
+			(xy 241.3 223.52) (xy 241.3 220.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "bbb41bde-f790-4242-aa63-19a2f1a1256d")
+	)
+	(wire
+		(pts
+			(xy 233.68 147.32) (xy 233.68 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "be759a82-3ab2-4e90-94ae-6acef558985c")
+	)
+	(wire
+		(pts
+			(xy 162.56 132.08) (xy 162.56 130.81)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "c1f090f7-6293-47f7-b875-44ec6d18d777")
+	)
+	(wire
+		(pts
+			(xy 162.56 130.81) (xy 193.04 130.81)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "c4da361e-889e-4651-a64b-ebbb96d39d56")
+	)
+	(wire
+		(pts
+			(xy 170.18 149.86) (xy 170.18 152.4)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "c6072fee-17bf-4d07-a462-9b9f7bc98e70")
+	)
+	(wire
+		(pts
+			(xy 218.44 226.06) (xy 213.36 226.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "c9c051e2-4880-431a-bed5-1d769867ba78")
+	)
+	(wire
+		(pts
+			(xy 218.44 228.6) (xy 218.44 231.14)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "cfe214f1-9d55-4fd1-a139-17f8992993d5")
+	)
+	(wire
+		(pts
+			(xy 248.92 228.6) (xy 248.92 233.68)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "d5204ada-f6c7-439e-bb8f-c38c8c15a033")
+	)
+	(wire
+		(pts
+			(xy 182.88 226.06) (xy 177.8 226.06)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "dd855d64-4841-4d1d-aed9-23bb1b083742")
+	)
+	(wire
+		(pts
+			(xy 243.84 220.98) (xy 241.3 220.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "ddb5ec96-1814-4aae-b47e-d45bcd1f9459")
+	)
+	(wire
+		(pts
+			(xy 205.74 111.76) (xy 193.04 111.76)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "de737719-e0fd-4c3c-9d2c-1811a478ecea")
+	)
+	(wire
+		(pts
+			(xy 193.04 147.32) (xy 193.04 149.86)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "e33e655f-13f7-4224-9191-676ea527c3a1")
+	)
+	(wire
+		(pts
+			(xy 198.12 144.78) (xy 193.04 144.78)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "e4f2fb67-1770-43b3-8f28-c5ecd8cc83e1")
+	)
+	(wire
+		(pts
+			(xy 248.92 212.09) (xy 248.92 210.82)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "e87c6bf3-30b0-4188-a1ba-94a7d679200f")
+	)
+	(wire
+		(pts
+			(xy 218.44 190.5) (xy 218.44 193.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "eaa5f447-46da-4118-957d-52c3641408a5")
+	)
+	(wire
+		(pts
+			(xy 205.74 190.5) (xy 205.74 193.04)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "f5d8a591-de1b-4acb-898d-ef6418d1b957")
+	)
+	(wire
+		(pts
+			(xy 198.12 147.32) (xy 193.04 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "f86d0cf1-75f1-4e06-a45d-626c73a09359")
+	)
+	(wire
+		(pts
+			(xy 241.3 220.98) (xy 213.36 220.98)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "f95b654e-385a-40a6-8f94-c16ce77acffa")
+	)
+	(wire
+		(pts
+			(xy 198.12 142.24) (xy 193.04 142.24)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "fe1f14b9-956a-497a-a795-894624832550")
+	)
+	(wire
+		(pts
+			(xy 228.6 147.32) (xy 233.68 147.32)
+		)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(uuid "ff928808-d126-488a-b40f-001070cac60e")
+	)
+	(hierarchical_label "IN1"
+		(shape input)
+		(at 193.04 142.24 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2716e0de-1d6d-4e8b-bb09-f095bbf6990e")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 193.04 142.24 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN2"
+		(shape input)
+		(at 193.04 144.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5a240242-0218-4e8f-a55a-d2a421859789")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 193.04 144.78 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN3"
+		(shape input)
+		(at 218.44 223.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "89086095-77a0-4786-8e3a-682b86545646")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 218.44 223.52 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(hierarchical_label "IN4"
+		(shape input)
+		(at 218.44 226.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "9ecf2622-ada0-4849-a8d8-d1947380c196")
+		(property "Sheet References" "${INTERSHEET_REFS}"
+			(at 218.44 226.06 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 218.44 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2ae83939-f918-4585-8976-a8d5e283e5fb")
+		(property "Reference" "#PWR019"
+			(at 218.44 199.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 199.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 199.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 199.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 195.58 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a641bc93-85fe-4265-aa1d-5016a1be41cf")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:284391-2")
+		(at 251.46 137.16 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "33148ab4-5ee9-4220-af0a-7a404b92ce9b")
+		(property "Reference" "J2"
+			(at 246.38 127 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "284391-2"
+			(at 246.3762 129.5457 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "CELUS:284391-2"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Modular Terminal Block, 12A, 2mm2, 1 Row(s), 1 Deck(s)"
+			(at 251.46 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 251.46 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TE CONNECTIVITY LTD"
+			(at 251.46 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "284391-2"
+			(at 251.46 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cf291b6f-0b0a-45cb-a62c-b1af3f8d3332")
+		)
+		(pin "2"
+			(uuid "2e939279-8e15-4ec4-8b5d-bd0eefa5d1c0")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:PVG3A104C01R00")
+		(at 162.56 139.7 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "369eb67a-e404-4222-a700-fe8ec1e0444e")
+		(property "Reference" "TR1"
+			(at 154.94 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "100k"
+			(at 154.94 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "CELUS:PVG3A104C01R00"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Trimmer, Cermet, 0.25W, 100000ohm, 20% +/-Tol, 150ppm/Cel, 1 Turn(s), 1413"
+			(at 162.56 139.7 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 162.56 139.7 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOURNS INC"
+			(at 162.56 139.7 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PVG3A104C01R00"
+			(at 162.56 139.7 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85dff3ed-b68c-4413-94ad-607b2b55b5e3")
+		)
+		(pin "2"
+			(uuid "bdd718ed-12c1-4253-9aa7-91b6127757b2")
+		)
+		(pin "3"
+			(uuid "4db089ad-8d7d-4a92-a6b5-e1c9018c3e94")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "TR1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:TB67H450AFNG,EL")
+		(at 213.36 142.24 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3bf50e50-57f0-49f1-9c74-5de23fcd394f")
+		(property "Reference" "U1"
+			(at 203.2 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "TB67H450AFNG,EL"
+			(at 203.2 132.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "CELUS:TB67H450AFNG,EL"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TOSHIBA CORP - TB67H450AFNG,EL"
+			(at 213.36 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 213.36 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TOSHIBA CORP"
+			(at 213.36 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TB67H450AFNG,EL"
+			(at 213.36 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e8e3629-dea4-46db-8e56-4377946083c3")
+		)
+		(pin "2"
+			(uuid "52fe623e-7d17-4995-81b7-205b5e62c72e")
+		)
+		(pin "3"
+			(uuid "0330c8fc-4573-487e-bcb8-9dda6f3a4ee6")
+		)
+		(pin "4"
+			(uuid "42fbfd63-4694-404d-a67f-6f86bc3e685b")
+		)
+		(pin "5"
+			(uuid "dcd44ce9-c9d6-4cd1-a744-9203d7e7e471")
+		)
+		(pin "6"
+			(uuid "69a6bda7-c540-4eb5-a935-2f28563a8e16")
+		)
+		(pin "7"
+			(uuid "8ad11be8-40f1-41fb-b9bd-47f4018866c4")
+		)
+		(pin "8"
+			(uuid "7dd74015-788e-44ac-a20b-eb90f507fc2b")
+		)
+		(pin "9"
+			(uuid "c4b42cfd-5d5d-45ee-98e4-69274f1f9027")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 241.3 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4e8933e5-abd3-4fc1-9479-97a7550999f7")
+		(property "Reference" "#PWR022"
+			(at 241.3 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 237.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 241.3 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 241.3 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 241.3 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efbde7c4-694c-490b-b33f-d1e953275e62")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 233.68 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "544f9781-134c-461a-adc5-206f1ee0955c")
+		(property "Reference" "#PWR016"
+			(at 233.68 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 233.68 156.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 233.68 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 233.68 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 233.68 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9eb1d5fd-f10d-434e-a286-aa90ad12bacf")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:875105645005")
+		(at 205.74 185.42 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "56b71f84-11cd-4730-9a98-a4b126f7b54e")
+		(property "Reference" "C8"
+			(at 203.2 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "47uF"
+			(at 203.2 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:875105645005"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized, Aluminum (solid Polymer), 35V, 20% +Tol, 20% -Tol, 47uF, Surface Mount, 2626"
+			(at 205.74 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "2626"
+			(at 205.74 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "WUERTH ELEKTRONIK GMBH & CO KG"
+			(at 205.74 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "875105645005"
+			(at 205.74 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "941d7014-8e25-49f7-b5c3-f518790978af")
+		)
+		(pin "2"
+			(uuid "839010a4-285a-42c5-bfad-2e5df67ae611")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:TB67H450AFNG,EL")
+		(at 198.12 223.52 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "61c49756-5787-47dc-b099-1544c7510bc2")
+		(property "Reference" "U2"
+			(at 208.28 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "TB67H450AFNG,EL"
+			(at 208.28 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "CELUS:TB67H450AFNG,EL"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TOSHIBA CORP - TB67H450AFNG,EL"
+			(at 198.12 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 198.12 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TOSHIBA CORP"
+			(at 198.12 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TB67H450AFNG,EL"
+			(at 198.12 223.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "685aca46-9502-4f85-affc-589469e22397")
+		)
+		(pin "2"
+			(uuid "1753795c-7b2e-434f-8264-1ed47bc38ce3")
+		)
+		(pin "3"
+			(uuid "0d223e6a-cf54-4f33-84b8-fa09fc274172")
+		)
+		(pin "4"
+			(uuid "ccb5cb97-d4d7-4b35-89c3-fddc8755c4fb")
+		)
+		(pin "5"
+			(uuid "7dbcd75c-70cd-4d8a-9ed5-5ad102720c1e")
+		)
+		(pin "6"
+			(uuid "d2a9d518-d16d-4c37-ba4e-2c30cfe4b0d3")
+		)
+		(pin "7"
+			(uuid "57421681-8d24-4127-9bf9-cbae916120fc")
+		)
+		(pin "8"
+			(uuid "e1495f29-837e-46bf-b407-955bd0f12ef4")
+		)
+		(pin "9"
+			(uuid "0ac45f89-15d9-4362-bcef-b8fde8186259")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "U2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 218.44 243.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7b30e1ec-da29-406f-b048-d2170083e327")
+		(property "Reference" "#PWR024"
+			(at 218.44 247.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 247.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 247.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 247.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5acd023c-4b69-4948-a32d-878a60e67320")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:KGM05AR51E104KH")
+		(at 170.18 144.78 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "828fe111-2b58-4491-bc4e-872c1a9f55fc")
+		(property "Reference" "C6"
+			(at 172.72 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.1 uF"
+			(at 172.72 147.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:KGM05AR51E104KH"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 25V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(at 170.18 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 170.18 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KYOCERA AVX COMPONENTS CORP"
+			(at 170.18 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KGM05AR51E104KH"
+			(at 170.18 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5a51473-5d1a-4ee3-9817-077971a3ea7f")
+		)
+		(pin "2"
+			(uuid "23336eab-4b2e-4e14-a416-ca2a129e15d4")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:RCWE1206R220FKEA")
+		(at 193.04 154.94 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "865d33f4-3f79-4533-bf0b-e4e41f2117b5")
+		(property "Reference" "R4"
+			(at 195.58 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.22"
+			(at 195.58 157.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.5W, 0.22ohm, 0.3317V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 1206"
+			(at 193.04 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 193.04 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "VISHAY INTERTECHNOLOGY INC"
+			(at 193.04 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCWE1206R220FKEA"
+			(at 193.04 154.94 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "de8e7eb6-f213-4afb-98ef-816ba2dd3de7")
+		)
+		(pin "2"
+			(uuid "7c7f734d-1557-4743-8879-0b01b5d80285")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:284391-2")
+		(at 160.02 218.44 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "882a6dde-d070-4031-8296-9421113485af")
+		(property "Reference" "J3"
+			(at 165.1 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "284391-2"
+			(at 165.1038 210.8257 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "CELUS:284391-2"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Modular Terminal Block, 12A, 2mm2, 1 Row(s), 1 Deck(s)"
+			(at 160.02 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 160.02 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TE CONNECTIVITY LTD"
+			(at 160.02 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "284391-2"
+			(at 160.02 218.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fc785507-cae2-4862-b356-ab07ea43afcf")
+		)
+		(pin "2"
+			(uuid "22d15493-9625-4ae3-822c-7dc8650f7d8d")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "J3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:PVG3A104C01R00")
+		(at 248.92 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "99b9db4a-8517-4dfb-9491-17dbdb9bbf7c")
+		(property "Reference" "TR2"
+			(at 256.54 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "100k"
+			(at 256.54 223.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "CELUS:PVG3A104C01R00"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Trimmer, Cermet, 0.25W, 100000ohm, 20% +/-Tol, 150ppm/Cel, 1 Turn(s), 1413"
+			(at 248.92 220.98 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" ""
+			(at 248.92 220.98 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "BOURNS INC"
+			(at 248.92 220.98 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PVG3A104C01R00"
+			(at 248.92 220.98 180)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9be00b5-8397-4db0-a2e5-8c9c68345376")
+		)
+		(pin "2"
+			(uuid "53927c8a-edf6-42b2-9850-8a8f5674bf29")
+		)
+		(pin "3"
+			(uuid "23324951-9a67-4d2f-81a2-a29124ea1da7")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "TR2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:VSYS")
+		(at 162.56 129.54 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9caf1cb8-76f2-4437-b6fd-9054ed458570")
+		(property "Reference" "#PWR013"
+			(at 162.56 125.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 162.56 125.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 125.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 125.54 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f5c63f0-c580-4173-b165-b38d9bcddeac")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:VSYS")
+		(at 248.92 210.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a2d7d110-a864-42b8-baba-bed9bf7d472c")
+		(property "Reference" "#PWR020"
+			(at 248.92 206.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 248.92 206.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 206.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 206.82 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b61e714c-2715-4e9e-b0f3-2b2a212be795")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:875105645005")
+		(at 205.74 104.14 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a7b4069a-560f-4497-a098-afe5d5bdc666")
+		(property "Reference" "C5"
+			(at 208.28 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "47uF"
+			(at 208.28 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:875105645005"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized, Aluminum (solid Polymer), 35V, 20% +Tol, 20% -Tol, 47uF, Surface Mount, 2626"
+			(at 205.74 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "2626"
+			(at 205.74 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "WUERTH ELEKTRONIK GMBH & CO KG"
+			(at 205.74 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "875105645005"
+			(at 205.74 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c08f6f1f-fa78-4395-9857-2bfb00be88bd")
+		)
+		(pin "2"
+			(uuid "800aa338-d30d-4e3c-b6d8-f2bde5140cd5")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:06035C104K4T2A")
+		(at 193.04 104.14 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "acc86695-437c-4d5d-842d-e83a6dd9ebc3")
+		(property "Reference" "C4"
+			(at 195.58 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 195.58 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:06035C104K4T2A"
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 297.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0603"
+			(at 193.04 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 193.04 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KYOCERA AVX COMPONENTS CORP"
+			(at 193.04 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "06035C104K4T2A"
+			(at 193.04 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ce7a398-8849-4c18-b36a-38e50166907e")
+		)
+		(pin "2"
+			(uuid "a9d8d423-c4b8-452b-874b-660522a81368")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:VSYS")
+		(at 193.04 96.52 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b7e101d0-3947-49cf-8500-b97e6d545ddb")
+		(property "Reference" "#PWR011"
+			(at 193.04 92.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 193.04 92.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 92.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 92.52 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f68728a-4ac9-48f7-990d-6793ef9dfe16")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 193.04 162.56 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c58dc820-a28a-4210-b904-2bf3f099960c")
+		(property "Reference" "#PWR017"
+			(at 193.04 166.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 166.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 166.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 166.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8666202d-a63e-4254-b572-2fe44ccecf3f")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 170.18 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c7406879-3bb3-44bc-8cfd-04fb493168d4")
+		(property "Reference" "#PWR015"
+			(at 170.18 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 156.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 170.18 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "084d9ff0-81f7-4934-afac-59a2e5c45a53")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 162.56 152.4 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c97f2f8c-d4ca-48cd-ac5d-b1b43ac7c57d")
+		(property "Reference" "#PWR014"
+			(at 162.56 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 156.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 156.4 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 162.56 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e72220f5-48a2-433f-8d9f-4febb6479294")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:RCWE1206R220FKEA")
+		(at 218.44 236.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dcea5a5a-b0b5-406b-87d6-d9fcc07c0847")
+		(property "Reference" "R5"
+			(at 215.9 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.22"
+			(at 215.9 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fixed Resistor, Metal Glaze/thick Film, 0.5W, 0.22ohm, 0.3317V, 1% +/-Tol, 100ppm/Cel, Surface Mount, 1206"
+			(at 218.44 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1206"
+			(at 218.44 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "VISHAY INTERTECHNOLOGY INC"
+			(at 218.44 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RCWE1206R220FKEA"
+			(at 218.44 236.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "52423450-c06e-4488-960b-fafa7afe9fe8")
+		)
+		(pin "2"
+			(uuid "8565e0ed-d796-43d7-b4d6-00e275854e4a")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:VSYS")
+		(at 218.44 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e0fe779d-d63c-42da-86d9-f11e9df1b0ee")
+		(property "Reference" "#PWR018"
+			(at 218.44 173.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VSYS"
+			(at 218.44 173.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 173.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 173.8 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "525d5046-5c7e-46d1-8e25-151e4238303d")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:KGM05AR51E104KH")
+		(at 241.3 226.06 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e2e87d96-0f86-4086-9dd3-09c485d3c028")
+		(property "Reference" "C9"
+			(at 238.76 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.1 uF"
+			(at 238.76 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:KGM05AR51E104KH"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 25V, 10% +Tol, 10% -Tol, X5R, 15% TC, 0.1uF, Surface Mount, 0402"
+			(at 241.3 226.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0402"
+			(at 241.3 226.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KYOCERA AVX COMPONENTS CORP"
+			(at 241.3 226.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KGM05AR51E104KH"
+			(at 241.3 226.06 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33145b8f-ee1b-499f-a0d3-d35fc89f6994")
+		)
+		(pin "2"
+			(uuid "879798bb-3d18-4fc4-8995-2aec0fb04c7d")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 193.04 114.3 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8a57571-66a7-4142-b697-9af71459cda8")
+		(property "Reference" "#PWR012"
+			(at 193.04 118.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 193.04 118.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 193.04 118.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 193.04 118.3 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 193.04 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d17d7205-5f27-4bad-b63f-6a938b3fc1cc")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 177.8 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea9341f5-4ac7-4c4b-b7fe-c14d5855885b")
+		(property "Reference" "#PWR023"
+			(at 177.8 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 177.8 237.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f3bba74-fb7d-4f03-92aa-f423a811231f")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:GND")
+		(at 248.92 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f0655045-c112-46b3-838e-8980d70780f9")
+		(property "Reference" "#PWR021"
+			(at 248.92 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 248.92 237.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 248.92 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 248.92 237.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 248.92 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d9e3df7-225c-47a6-aff1-46f9ce5b377b")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "CELUS:06035C104K4T2A")
+		(at 218.44 185.42 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f0c038fc-2fd6-4869-a078-834697a148d8")
+		(property "Reference" "C7"
+			(at 215.9 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 215.9 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "CELUS:06035C104K4T2A"
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 411.48 378.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Ceramic Capacitor, Multilayer, Ceramic, 50V, 10% +Tol, 10% -Tol, X7R, 15% TC, 0.1uF, Surface Mount, 0603"
+			(at 218.44 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 218.44 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "KYOCERA AVX COMPONENTS CORP"
+			(at 218.44 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "06035C104K4T2A"
+			(at 218.44 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0d04cdd-909e-443c-8d8b-3690b58ba4f8")
+		)
+		(pin "2"
+			(uuid "d6ad68bf-2f85-49cc-aa5b-e9b0326e2868")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287/fc595df2-01dc-437e-b048-8afed95a4f0d"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+)
