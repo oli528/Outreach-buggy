@@ -12,24 +12,27 @@
 		(comment 3 "robot")
 	)
 	(lib_symbols
-		(symbol "Mechanical:MountingHole"
+		(symbol "1:GND"
+			(power global)
 			(pin_names
-				(offset 1.016)
+				(offset 0.762)
 			)
 			(exclude_from_sim no)
-			(in_bom no)
+			(in_bom yes)
 			(on_board yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -54,7 +57,144 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "Description" "Power symbol creates a global label"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global ground gnd"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.127 -2.54) (xy 0.127 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(hide yes)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
 				(at 0 0 0)
 				(hide yes)
 				(effects
@@ -72,7 +212,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
+			(property "ki_fp_filters" "MountingHole*Pad*"
 				(at 0 0 0)
 				(hide yes)
 				(effects
@@ -81,9 +221,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_0_1"
+			(symbol "MountingHole_Pad_0_1"
 				(circle
-					(center 0 0)
+					(center 0 1.27)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -94,8 +234,46 @@
 					)
 				)
 			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
 			(embedded_fonts no)
 		)
+	)
+	(junction
+		(at 43.18 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "240dbb6e-0a3c-4324-8ee4-aee6efe1e209")
+	)
+	(junction
+		(at 43.18 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "927283ee-1364-45dc-8275-010a215ba6ae")
+	)
+	(junction
+		(at 43.18 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab83c494-761e-4a63-aba0-ff24cf8b15b4")
 	)
 	(bus_entry
 		(at 55.88 64.77)
@@ -141,6 +319,15 @@
 			(type default)
 		)
 		(uuid "5307aa94-1a5d-4114-9c7a-262aaf6a4fba")
+	)
+	(bus_entry
+		(at 55.88 43.18)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a43b3c8-def4-427b-913d-c7f58c2c8ed6")
 	)
 	(bus_entry
 		(at 55.88 50.8)
@@ -206,6 +393,15 @@
 		(uuid "f981946c-cf58-4500-861b-a20967a38cf7")
 	)
 	(bus_entry
+		(at 55.88 67.31)
+		(size 2.54 2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcc6bf51-0af6-4314-8a92-8e730cbe7762")
+	)
+	(bus_entry
 		(at 55.88 59.69)
 		(size 2.54 2.54)
 		(stroke
@@ -213,6 +409,16 @@
 			(type default)
 		)
 		(uuid "fd601ab3-93d5-4391-b2a7-ab1b4574dfc1")
+	)
+	(wire
+		(pts
+			(xy 35.56 78.74) (xy 43.18 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b2737a-f0bb-44c8-a993-a3d36569e6c0")
 	)
 	(wire
 		(pts
@@ -266,6 +472,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 88.9) (xy 43.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "467c85a8-0f2a-4dc1-a688-296abdb211b3")
+	)
+	(wire
+		(pts
 			(xy 38.1 60.96) (xy 55.88 60.96)
 		)
 		(stroke
@@ -293,6 +509,16 @@
 			(type default)
 		)
 		(uuid "551d12f4-7bb1-4087-80ec-5a74edf5c56f")
+	)
+	(bus
+		(pts
+			(xy 58.42 45.72) (xy 58.42 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b185f8a-4607-4190-a202-b2cf21279363")
 	)
 	(bus
 		(pts
@@ -336,6 +562,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 88.9) (xy 35.56 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b0e0e31-9d8a-40f3-a749-e07e992a6990")
+	)
+	(wire
+		(pts
 			(xy 38.1 59.69) (xy 55.88 59.69)
 		)
 		(stroke
@@ -374,6 +610,26 @@
 		)
 		(uuid "a866d921-068d-444f-b2e3-8d794daeff67")
 	)
+	(wire
+		(pts
+			(xy 38.1 67.31) (xy 55.88 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be98348a-d3fd-46f5-b36e-c652af78545a")
+	)
+	(bus
+		(pts
+			(xy 58.42 68.58) (xy 58.42 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2ea1620-0e31-4687-8cf3-ce5b1a23af08")
+	)
 	(bus
 		(pts
 			(xy 58.42 64.77) (xy 58.42 66.04)
@@ -386,6 +642,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 109.22) (xy 43.18 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1ca5011-d33c-4125-bd2c-f152dc40d07d")
+	)
+	(wire
+		(pts
 			(xy 38.1 64.77) (xy 55.88 64.77)
 		)
 		(stroke
@@ -393,6 +659,36 @@
 			(type default)
 		)
 		(uuid "d2aeb5bb-f997-49c0-ac11-69ed8f56e3f4")
+	)
+	(wire
+		(pts
+			(xy 35.56 99.06) (xy 43.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4f8d8f0-12d6-4351-b32a-4c960ab61e2e")
+	)
+	(wire
+		(pts
+			(xy 38.1 43.18) (xy 55.88 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6f105d3-a9d8-4388-8c6d-c7b544ad49b8")
+	)
+	(wire
+		(pts
+			(xy 43.18 78.74) (xy 43.18 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8f9ae2e-1854-4c68-8f20-1fe0c42f873a")
 	)
 	(wire
 		(pts
@@ -424,9 +720,19 @@
 		)
 		(uuid "ee567835-a0bf-4839-808a-ca4a421b8031")
 	)
+	(wire
+		(pts
+			(xy 43.18 109.22) (xy 43.18 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f3905e42-f4e1-4597-b758-bca221613259")
+	)
 	(bus
 		(pts
-			(xy 58.42 44.45) (xy 58.42 52.07)
+			(xy 58.42 44.45) (xy 58.42 45.72)
 		)
 		(stroke
 			(width 0)
@@ -464,6 +770,17 @@
 			)
 		)
 	)
+	(hierarchical_label "GPIO26"
+		(shape input)
+		(at 38.1 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "07bc210e-a13a-4c9b-b0f7-587a0e2db847")
+	)
 	(hierarchical_label "D_N"
 		(shape bidirectional)
 		(at 38.1 41.91 180)
@@ -483,6 +800,17 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "GPIO26"
+		(shape output)
+		(at 38.1 67.31 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "35cd70d1-4cb3-4a22-817b-60f3f4cbee29")
 	)
 	(hierarchical_label "IN4"
 		(shape input)
@@ -685,99 +1013,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 25.4 104.14 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 33.02 99.06 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1691ec51-0674-4697-a830-680a28ea610b")
-		(property "Reference" "H4"
-			(at 27.94 102.8699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 27.94 105.4099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 25.4 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 25.4 104.14 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "robot"
-				(path "/26d8f456-f093-4308-8318-4d064565c287"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 25.4 99.06 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "51dabccc-6b9a-477b-a160-66d5ab836197")
+		(uuid "20c2baf5-67a0-437f-8238-60e70f8be081")
 		(property "Reference" "H3"
-			(at 27.94 97.7899 0)
+			(at 31.75 92.71 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 27.94 100.3299 0)
+		(property "Value" "MountingHole_Pad"
+			(at 31.75 95.25 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 25.4 99.06 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 33.02 99.06 0)
 			(hide yes)
 			(effects
 				(font
@@ -786,7 +1048,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 99.06 0)
+			(at 33.02 99.06 0)
 			(hide yes)
 			(effects
 				(font
@@ -794,14 +1056,17 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 25.4 99.06 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 33.02 99.06 0)
 			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "13bd574c-1450-4314-bc76-dfa381b37c87")
 		)
 		(instances
 			(project "robot"
@@ -813,35 +1078,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 25.4 88.9 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 33.02 78.74 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "58058685-6457-4cba-b283-981aaab0c2ee")
+		(uuid "3e326306-9ae3-47b1-b9b4-695046a4d759")
 		(property "Reference" "H1"
-			(at 27.94 87.6299 0)
+			(at 31.75 72.39 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 27.94 90.1699 0)
+		(property "Value" "MountingHole_Pad"
+			(at 31.75 74.93 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 25.4 88.9 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 33.02 78.74 0)
 			(hide yes)
 			(effects
 				(font
@@ -850,7 +1113,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 88.9 0)
+			(at 33.02 78.74 0)
 			(hide yes)
 			(effects
 				(font
@@ -858,14 +1121,17 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 25.4 88.9 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 33.02 78.74 0)
 			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "3d100f0c-bcba-490c-a81e-a01e0518a3d0")
 		)
 		(instances
 			(project ""
@@ -877,35 +1143,33 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 25.4 93.98 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 33.02 109.22 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "7b5fe377-b2d7-4b08-a449-aa044150c6f5")
-		(property "Reference" "H2"
-			(at 27.94 92.7099 0)
+		(uuid "6e318417-7d5b-4ae1-87c8-c8fbb339f9ed")
+		(property "Reference" "H4"
+			(at 31.75 102.87 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 27.94 95.2499 0)
+		(property "Value" "MountingHole_Pad"
+			(at 31.75 105.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
-			(at 25.4 93.98 0)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 33.02 109.22 0)
 			(hide yes)
 			(effects
 				(font
@@ -914,7 +1178,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 25.4 93.98 0)
+			(at 33.02 109.22 0)
 			(hide yes)
 			(effects
 				(font
@@ -922,14 +1186,82 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 25.4 93.98 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 33.02 109.22 0)
 			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "fcd8c5da-4a59-4b23-8140-52ec3605784a")
+		)
+		(instances
+			(project "robot"
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 33.02 88.9 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "70fbcaf8-6867-4009-b29c-c7de83cf6201")
+		(property "Reference" "H2"
+			(at 31.75 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 31.75 85.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad"
+			(at 33.02 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 33.02 88.9 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d92d1b41-55e7-4543-9e8c-79120d153693")
 		)
 		(instances
 			(project "robot"
@@ -940,9 +1272,76 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "1:GND")
+		(at 43.18 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "75b6b9a5-9e95-4288-9b9d-a5d6eba23125")
+		(property "Reference" "#PWR01"
+			(at 43.18 115.57 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 113.03 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label"
+			(at 43.18 109.22 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbedff00-14b1-413a-ae70-58b8e7d7d7ae")
+		)
+		(instances
+			(project ""
+				(path "/26d8f456-f093-4308-8318-4d064565c287"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 25.4 58.42)
-		(size 12.7 8.89)
+		(size 12.7 10.16)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -952,7 +1351,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1)
+			(color 255 255 194 1.0000)
 		)
 		(uuid "a7472255-1cb6-48ea-aa9b-bab29fa34eb2")
 		(property "Sheetname" "RP2040"
@@ -984,7 +1383,7 @@
 	)
 	(sheet
 		(at 25.4 39.37)
-		(size 12.7 3.81)
+		(size 12.7 5.08)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -994,7 +1393,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1)
+			(color 255 255 194 1.0000)
 		)
 		(uuid "bc3d51e4-a9d0-4211-aed5-c501f13ee49f")
 		(property "Sheetname" "sheet_1_USB Connector"
@@ -1035,7 +1434,7 @@
 			(type solid)
 		)
 		(fill
-			(color 255 255 194 1)
+			(color 255 255 194 1.0000)
 		)
 		(uuid "fc595df2-01dc-437e-b048-8afed95a4f0d")
 		(property "Sheetname" "sheet_3_DC Motor Driver"

@@ -2,4 +2,7 @@
   (version 7)
   (lib (name "1")(type "KiCad")(uri "${KIPRJMOD}/Symbol1.kicad_sym")(options "")(descr ""))
   (lib (name "RPI_RMC20452T")(type "KiCad")(uri "D:/Documents2/KiCad/9.99/symbols/RPI_RMC20452T.kicad_sym")(options "")(descr ""))
+  (lib (name "2025-08-08_17-27-32")(type "KiCad")(uri "${KIPRJMOD}/symbol/2025-08-08_17-27-32.kicad_sym")(options "")(descr ""))
+  (lib (name "MDOB128032GV-WI")(type "KiCad")(uri "${KIPRJMOD}/symbol/MDOB128032GV-WI.kicad_sym")(options "")(descr ""))
+  (lib (name "2025-08-09_09-51-59")(type "KiCad")(uri "${KIPRJMOD}/symbol/2025-08-09_09-51-59.kicad_sym")(options "")(descr ""))
 )
